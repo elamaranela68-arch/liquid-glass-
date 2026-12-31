@@ -26,6 +26,9 @@ public class MainActivity extends Activity {
 
         Button button = new Button(this);
         button.setText("Wallpaper மாற்று");
+        button.setTextColor(0xFFFFFFFF);
+        button.setTextSize(18);
+        button.setAllCaps(false);");
         button.setBackgroundResource(R.drawable.glass);
         button.setOnClickListener(v -> startActivity(Intent.createChooser(
             new Intent(Intent.ACTION_SET_WALLPAPER), "Wallpaper")));
