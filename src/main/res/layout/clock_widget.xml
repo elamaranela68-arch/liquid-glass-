@@ -1,13 +1,17 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent"
-    android:orientation="vertical" android:gravity="center"
-    android:background="@drawable/glass">
+    android:orientation="vertical" android:gravity="center">
     <TextClock android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:format12Hour="h:mm" android:format24Hour="HH:mm"
-        android:textColor="#FFFFFF" android:textSize="56sp"/>
+        android:fontFamily="sans-serif-condensed-medium"
+        android:textScaleX="0.55" android:textSize="140sp"
+        android:includeFontPadding="false"
+        android:textColor="#55FFFFFF"
+        android:shadowColor="#CCFFFFFF" android:shadowRadius="3"
+        android:shadowDx="-2" android:shadowDy="-2"/>
     <TextClock android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:format12Hour="EEEE, d MMMM" android:format24Hour="EEEE, d MMMM"
-        android:textColor="#FFFFFF" android:textSize="16sp"/>
+        android:textColor="#DDFFFFFF" android:textSize="16sp"/>
 </LinearLayout>
