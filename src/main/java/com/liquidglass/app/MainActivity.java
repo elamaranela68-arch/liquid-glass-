@@ -18,17 +18,17 @@ public class MainActivity extends Activity {
         root.setPadding(60, 60, 60, 60);
         root.setBackground(new GradientDrawable(
             GradientDrawable.Orientation.TL_BR,
-            new int[]{0xFF3A1C71, 0xFFD76D77, 0xFFFFAF7B}));
+            new int[]{0xFF020B24, 0xFF001F54, 0xFF003A8C}));
 
         root.addView(getLayoutInflater()
             .inflate(R.layout.clock_widget, root, false),
-            new LinearLayout.LayoutParams(-1, 600));
+            new LinearLayout.LayoutParams(-1, 700));
 
         Button button = new Button(this);
         button.setText("Wallpaper மாற்று");
         button.setTextColor(0xFFFFFFFF);
         button.setTextSize(18);
-        button.setAllCaps(false);");
+        button.setAllCaps(false);
         button.setBackgroundResource(R.drawable.glass);
         button.setOnClickListener(v -> startActivity(Intent.createChooser(
             new Intent(Intent.ACTION_SET_WALLPAPER), "Wallpaper")));
